@@ -11,7 +11,7 @@ chrome.runtime.onInstalled.addListener(() => {
   });
 });
 
-chrome.contextMenus.onClicked.addListener((info, tab) => {
+chrome.contextMenus.onClicked.addListener((info, _tab) => {
   if (info.menuItemId === id) {
     const regexp = /^https:\/\/store.steampowered.com\/app\/(?<gameId>\d+)\//;
     const gameId = info.pageUrl.match(regexp)?.groups?.gameId;

@@ -2,12 +2,17 @@
   "name": "chrome-ext-steam-price-history",
   "version": "0.1.0",
   "description": "",
-  "main": "index.js",
   "keywords": [],
-  "author": "jay-es",
   "license": "MIT",
+  "author": "jay-es",
+  "main": "index.js",
+  "scripts": {
+    "lint": "oxlint",
+    "format": "oxfmt ."
+  },
   "devDependencies": {
-    "@biomejs/biome": "1.8.3",
-    "@types/chrome": "^0.0.270"
+    "@types/chrome": "^0.0.270",
+    "oxfmt": "^0.53.0",
+    "oxlint": "^1.68.0"
   }
 }
